@@ -3,4 +3,6 @@ Notes on Clean Up Work
 - indexed missing scholia (non-Mains) through 167r
 - started just cleaning main scholia from 167v
 
-- still missing other non-main scholia indices from 167v to 174v
+- still missing all other non-main scholia indices from 167v to 174v
+
+- 175r missing interiors and exterior indices 
