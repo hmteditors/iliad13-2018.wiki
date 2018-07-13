@@ -17,4 +17,4 @@ Notes on Clean Up Work
 - 179v
 - 180r
 
-realized at 178v, that images are not matched to the correct xml edition of main scholia. I hope this is only affecting the ones labeled A... 
+realized at 178v, that images are not matched to the correct xml edition of main scholia. I hope this is only affecting the ones labeled A... xml A34 corresponds to image A32 
