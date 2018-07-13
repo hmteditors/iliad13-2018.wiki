@@ -7,3 +7,4 @@ Notes on Clean Up Work
 
 - 175r missing interiors, interlinear, and exterior indices 
 - 175v missing interior and interlinear indices
+- 176r missing interior indices
