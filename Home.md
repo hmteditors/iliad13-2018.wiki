@@ -6,3 +6,4 @@ Notes on Clean Up Work
 - still missing all other non-main scholia indices from 167v to 174v
 
 - 175r missing interiors, interlinear, and exterior indices 
+- 175v missing interior and interlinear indices
