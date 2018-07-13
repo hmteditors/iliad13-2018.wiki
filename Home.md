@@ -1,0 +1,4 @@
+Notes on Clean Up Work
+
+- indexed missing scholia (non-Mains) through 167r
+- started just cleaning main scholia from 167v
