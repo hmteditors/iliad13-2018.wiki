@@ -33,3 +33,4 @@ Both of these tasks should be quick and easy
   - named entities without URNs
   - it appears in almost all the scholia that when they were edited, anywhere there is TEI mark up, the editors lost the first letter in subsequent words (e.g. when they tagged a persName they somehow grabbed the next letter in the next word and lost it when they were tagging so `Ἑκτωρ δε` became `<persName n="blah">Ἑκτωρ</persName>ε` 
   - there is some terrible discourse disambiguation mark up in Book 13 as well and that must be reviewed 
+  - many of the scholia are missing passage references 
