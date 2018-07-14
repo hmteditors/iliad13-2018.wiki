@@ -16,3 +16,4 @@ Both of these tasks should be quick and easy
 
 - other ongoing issues:
 1. weird thing happened when I validated 169r, a scholion from 169v popped up on the bad characters report, as far as I can tell, everything in the dse relations was done correctly, so I'm stumped. Will see if present an issue still when I move on to the next folio
+2. were the reinserted lines dealt with, because the ones with comments are not treated in our scholia edition. 
