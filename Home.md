@@ -26,3 +26,9 @@ I need to:
 - re-run validation on all the folios to check bad xml and bad characters
 - figure out which folios are missing other scholia indices (at this point because of how bad the mains are, I doubt that we should salvage anything that might be in the archive and just go from fresh with what's in this repo)
 Both of these tasks should be quick and easy
+
+
+
+- things I will not be addressing:
+  - named entities without URNs
+  - it appears in almost all the scholia that when they were edited, anywhere there is TEI mark up, the editors lost the first letter in subsequent words (e.g. when they tagged a persName they somehow grabbed the next letter in the next word and lost it when they were tagging so `Ἑκτωρ δε` became `<persName n="blah">Ἑκτωρ</persName>ε` 
