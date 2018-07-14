@@ -11,10 +11,18 @@ Notes on Clean Up Work
 - 176v missing exterior, interior, interlinear indices
 - 177r missing interlinear, interior, exterior indices
 - 177v missing interlinear and interior indices
-- 178r missing interlinear and interior indices
-- 178v
+- 178r missing interlinear and interior indices (the triangle is a hot mess) 
+- 178v 
 - 179r
 - 179v
 - 180r
 
 realized at 178v, that images are not matched to the correct xml edition of main scholia. I hope this is only affecting the ones labeled A... xml A34 corresponds to image A32 
+
+
+
+as of 8:18 PM 7/13: bad dse triangle is fixed on the main scholia of Book 13.
+I need to:
+- re-run validation on all the folios to check bad xml and bad characters
+- figure out which folios are missing other scholia indices (at this point because of how bad the mains are, I doubt that we should salvage anything that might be in the archive and just go from fresh with what's in this repo)
+Both of these tasks should be quick and easy
